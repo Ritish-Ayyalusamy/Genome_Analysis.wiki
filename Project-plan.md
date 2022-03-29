@@ -26,13 +26,20 @@ The following analysis will be performed.
 Project Pipeline
 
 for DNA assembly Pacbio single-molecule real-time (Smrt) long read sequencing for use as a high-quality reference, Canu will be used to trim the data and correction, it will perform quality assessment on the reads.
+
 Assembly evaluation will be done using quast, with the help of reference gene in the article.
+
 Annotation will be done by Prokka to find genes and it's functions.
+
 Synteny comparision will be done using blastn for the two Leptospirillum strains and see how they have evolved. 
 Read trimming methods have been developed to assist read mapping by removing adapter sequences and low-sequencing-quality bases, of the reads need to be done to remove the illumina adapters.
+
 Reads Quality control of the trims need to be checked by using fastqc with raw reeds as reference.
+
 Aligning will be done using BWA which is a software package for mapping low-divergent sequences against a large reference genome.
+
 The sorted alignment can be used for differential expression using Htseq.
+
 Differential expression analysis means taking the normalised read count data and performing statistical analysis to discover quantitative changes in expression levels between experimental groups. It will help us in finding difference in expression in the the two growth conditions.
 
 Bottlenecks for this project will be the usage of uppmax and the unfamiliarity of using the tools and software. Canu, Htseq and BWA are the tools which will require the most time.

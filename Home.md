@@ -29,8 +29,8 @@ Project Pipeline
 
 for DNA assembly Pacbio single-molecule real-time (Smrt) long read sequencing for use as a high-quality reference, Canu will be used to trim the data and correction, it will perform quality assessment on the reads.
 Assembly evaluation will be done using quast, with the help of reference gene in the article.
-Annotation will be done by Prokka to find genes and it's processes.
-Synteny comparision will be done using blastn for the two Leptospirillum strains and how they have evolved. 
+Annotation will be done by Prokka to find genes and it's functions.
+Synteny comparision will be done using blastn for the two Leptospirillum strains and see how they have evolved. 
 Read trimming methods have been developed to assist read mapping by removing adapter sequences and low-sequencing-quality bases, of the reads need to be done to remove the illumina adapters.
 Reads Quality control of the trims need to be checked by using fastqc with raw reeds as reference.
 Aligning will be done using BWA which is a software package for mapping low-divergent sequences against a large reference genome.
@@ -58,7 +58,7 @@ The data and code will be separated in different folders and named properly.
 Time frame for the project 
 
 I will follow the appendix 3 timeline given in the lab manual.
-DNA assembly will be done before 8/4. The whole project will be done by 10/05 and the final date for submission is 13/05. 
+DNA assembly will be done before 8/04. The whole project will be done by 10/05 and the final date for submission is 13/05. 
 
 
 Project Organization

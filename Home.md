@@ -58,7 +58,10 @@ The data and code will be separated in different folders and named properly.
 Time frame for the project 
 
 I will follow the appendix 3 timeline given in the lab manual.
-DNA assembly will be done before 8/04. The whole project will be done by 10/05 and the final date for submission is 13/05. 
+DNA assembly will be done before 8/04.
+Genome assembly and gene annotation on 19/04.
+RNA mapping on 3/05. 
+The whole project will be done by 10/05 and the final date for submission is 13/05. 
 
 
 Project Organization

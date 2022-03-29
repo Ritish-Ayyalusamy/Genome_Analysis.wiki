@@ -1,6 +1,6 @@
 Background
 
-Leptospirillum ferriphilum plays a major role in acidic, metal-rich environments, where it represents one of the most prevalent iron oxidizers.It’s a gram-negative bacterium, it’s a chemolithoautotrophic and acidophilic bacteria. It plays a major role in acidic, meta-rich environment where it represents one of the most prevalent iron oxidizers. They are often found in sulfide mineral-containing environments. They cleavage the metal sulfide bond by oxidizing fe2+ to fe3+. They are used in biomining.
+Leptospirillum ferriphilum plays a major role in acidic, metal-rich environments, where it represents one of the most prevalent iron oxidizers.It’s a gram-negative bacterium, it’s a chemolithoautotrophic and acidophilic bacteria. It plays a major role in acidic, meta-rich environment where it represents one of the most prevalent iron oxidizers. They are often found in sulfide mineral-containing environments. They cleavage the metal sulfide bond by oxidizing fe2+ to fe3+. They are used in biomining,bio oxidation and bioleaching.
 
 
 Aim
@@ -43,7 +43,7 @@ Extra analysis
 Different software are  used to validate the results and additional software for understanding certain mechanisms.
 MUMerplot and BCFtools for assembly evaluation.
 eggNOGmapper for annotation.
-kegg for understanding the different pathways.
+KEGG for understanding the different pathways.
 Comparative genomics will be done.
 Deseq2 for visualization of differential expression
 

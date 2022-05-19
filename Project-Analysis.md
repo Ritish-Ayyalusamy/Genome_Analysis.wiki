@@ -38,7 +38,7 @@ code syntax
 -usegenus genus specific blast for database
 -rfam search for trna and rrna
 
-#Synteny Analysis
+# Synteny Analysis
 synteny analysis was done to observe conservation of homologus genes in L. ferriphilum and L. ferrooxidans. blastn is used to construct a pair wise alignment between the two organisms. Artemis Comparison Tool was used to observe areas of conservation between the sequences.
 
 # Quality assessment and preprocessing
@@ -51,4 +51,12 @@ code syntax
  
 fastqc is used on the RNA data for quality assessment.  
 
-#Mapping
+# Mapping
+Genes are mapped to the reference genome using BWA-Burrows Wheeler Alignment. The output of BWA is an alignment in .sam files, which will be converted to .bam files and sorted using samtools.
+
+# Expression analysis, htseq
+ HTSeq requires GFF file, which is one of the output file of prokka (Remove all the fasta sequences in the GFF file). To produce alignment using BWA,
+ the genome is indexed. The number of reads expressed on an identifiable gene on the assembled genome was counted using HTSeq.
+
+# Differential expression analysis
+To see the differences in the expression of different genes between the two different conditions of the cultures with iron and bioleaching cultures containing chalcopyrite. Deseq2 is the software used it uses Differential gene expression analysis based on the negative binomial distribution. Output of the htseq is used in deseq in R.

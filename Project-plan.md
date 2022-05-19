@@ -20,6 +20,7 @@ Reads preprocessing | Trimmomatic | 15 min (2 cores) |
 Reads quality control | Fastqc | 15 min | 
 Aligner | BWA | 5 hours (2 cores) |  
 Differential Expression | Htseq | 8 hours | 
+Differential Expression analysis | Deseq 2 | R |
 
 The following analysis will be performed.
 
@@ -52,7 +53,7 @@ MUMerplot and BCFtools for assembly evaluation.
 eggNOGmapper for annotation.
 KEGG for understanding the different pathways.
 Comparative genomics will be done.
-Deseq2 for visualization of differential expression
+
 
 Types of data
 
@@ -70,7 +71,7 @@ The whole project will be done by 10/05 and the final date for submission is 13/
 
 
 Project Organization
-A good data structure will be kept for the project since large amounts of data is involved. The files will be named properly and the metadata will be referenced properly. Microsoft word and excel will be used for project organization.
+A good data structure will be kept for the project since large amounts of data is involved. The files will be named properly and the metadata will be referenced properly.
 
 
 

@@ -1,11 +1,18 @@
 #Fastqc
-What is the structure of a FASTQ file?
 
-How is the quality of the data stored in the FASTQ files? How are paired reads
+What is the structure of a FASTQ file?How is the quality of the data stored in the FASTQ files? How are paired reads
 identified?
+FASTQ file is a text file that contains the sequence data.Each entry in a FASTQ files consists of 4 line
+A sequence identifier like @ with information about the sequencing run and the cluster.
+The sequence (the base calls; A, C, T, G and N).
+A separator, which is simply a plus (+) sign.
+The base call. These are Phred +33 encoded,numerical quality scores to each nucleotide or amino acid.
+Reference:https://emea.support.illumina.com/bulletins/2016/04/fastq-files-explained.html
+
 How is the quality of your data?
-What can generate the issues you observe in your data? Can these cause any
-problems during subsequent analyses?
+The RNA data was good after trimming to remove the adapters. The DNA data was not good since i used a command if read quality is less also to continue in Canu.
+
+What can generate the issues you observe in your data? Can these cause any problems during subsequent analyses?
 
 #Trimmomatic
 How many reads have been discarded after trimming?

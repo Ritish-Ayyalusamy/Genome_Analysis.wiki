@@ -4,6 +4,7 @@ The aim of the analysis is to replicate partly the work of Christel et al. Each 
 # Genome Assembly
 Canu is the software used for Genome assembly. The genomic DNA was sequenced using two PacBio reads from the experiment. Canu creates an assemble genome as well has an trimming step and a quality check.
 
+
 code syntax
 -p is the prefix
 -d directory
@@ -16,6 +17,9 @@ code syntax
 -r is the reference genome
 -o output directory
 
+Report https://github.com/Ritish-Ayyalusamy/Genome_Analysis/blob/main/quast/report.png
+GC content https://github.com/Ritish-Ayyalusamy/Genome_Analysis/blob/main/quast/gccontent.png
+
 MUMmer is a system for rapidly aligning entire genomes, whether in complete or draft form.
 
 code syntax
@@ -24,6 +28,7 @@ code syntax
 -c reverse matches
 -input is contigs
 -ref is reference file
+
 
 # Annotation
 It is required to determine the function and location of genes. Annotation helps in finding coding regions and it's important metabolic regions.
@@ -37,6 +42,7 @@ code syntax
 -strain gram negative or gram negative organism
 -usegenus genus specific blast for database
 -rfam search for trna and rrna
+
 
 # Synteny Analysis
 synteny analysis was done to observe conservation of homologus genes in L. ferriphilum and L. ferrooxidans. blastn is used to construct a pair wise alignment between the two organisms. Artemis Comparison Tool was used to observe areas of conservation between the sequences.
@@ -60,3 +66,6 @@ Genes are mapped to the reference genome using BWA-Burrows Wheeler Alignment. Th
 
 # Differential expression analysis
 To see the differences in the expression of different genes between the two different conditions of the cultures with iron and bioleaching cultures containing chalcopyrite. Deseq2 is the software used it uses Differential gene expression analysis based on the negative binomial distribution. Output of the htseq is used in deseq in R.
+PCA https://github.com/Ritish-Ayyalusamy/Genome_Analysis/blob/main/deseq2/plotPCA.png
+    https://github.com/Ritish-Ayyalusamy/Genome_Analysis/blob/main/deseq2/plotMA.png
+Volcano https://github.com/Ritish-Ayyalusamy/Genome_Analysis/blob/main/deseq2/plotVOLCANO.png

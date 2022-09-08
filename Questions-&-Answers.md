@@ -35,18 +35,32 @@ What information can you get from the plots and reports given by the assembler (
 histogram of read length,histogram of k-mers,Read length, overlaps, contig length,trimming information, unitigging  and summary of contig lengths.
 
 What intermediate steps generate informative output about the assembly?
+correction, trimming, Unitigging.
 
 How many contigs do you expect? How many do you obtain?
+I was expecting 1 contig ideally but got 2 contigs.
+Found, in version 2, after consensus generation:
+--   contigs:      2 sequences, total length 2617735 bp (including 0 repeats of total length 0 bp).
+--   bubbles:      0 sequences, total length 0 bp.
+--   unassembled:  53 sequences, total length 398548 bp.
+--
+-- Contig sizes based on genome size 2.62mbp.
 
 What is the difference between a ‘contig’ and a ‘unitig’?
+A unitig is a special kind of contig. Ideally, it is fully consistent with all the data including reads, overlaps, and mate constraints. In practice, unitigs can only be consistent with most of the data. Conceptually, a unitig is a high-confidence contig.A contig consists of a set of reads, a layout that includes all the reads and leaves no gaps, a multiple sequence alignment of the reads, and a consensus sequence. In practice contigs consist of one or more unitigs.
+http://wgs-assembler.sourceforge.net/wiki/index.php/Celera_Assembler_Terminology
 
 What is the difference between a ‘contig’ and a ‘scaffold’?
+A scaffold is an ordered and oriented set of one or more contigs with distances assigned to the gaps between contigs. In practice, each gap distance is computed from mate pairs that are anchored in neighbor contigs and span the gap. A scaffold implies a single sequence that possibly includes gaps. 
 
-What are the k-mers? What k-mer(s) should you use? What are the problems and
+What k-mer(s) should you use?
+A kmer is just a nucleotide sequence of a certain length. 
 
-benefits of choosing a small kmer? And a big k-mer?
+What are the problems and benefits of choosing a small kmer? And a big k-mer?
+A small k-mer increases the chances of finding graphs with longer sequences, but the graphs will be more complicated and tangled, as repeats will be difficult to resolve (if the k-mer is smaller than the repeated sequence, the graph will get alternative paths). A big k-mer makes it easier to resolve repeats and to get graphs with less alternative pathways, but it might create disconnected subgraphs. The ideal length depends on the read length and depth, and also the complexity of the sequence
 
 Some assemblers can include a read-correction step before doing the assembly.What is this step doing?
+
 
 How different do different assemblers perform for the same data?
 

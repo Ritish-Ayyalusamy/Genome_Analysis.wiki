@@ -143,7 +143,8 @@ LNU-LXX-Si00-14C-P | ERR2117291 | Batch,mineral
 LNU-LXX-Si00-14B-P | ERR2117290 | Batch,mineral
 LNU-LXX9-Si00-CnA-P-B1 | ERR2117289 | Continuous
 LNU-LXX9-Si00-CnA-P-B7 | ERR2117288 | Continuous
-data from the paper, from the differential expression experiment we have 10 results. Only 5 of them are used and the other five are replicates.
+
+Data from the paper, from the differential expression experiment we have 10 results. Only 5 of them are used and the other five are replicates.
 
 # Expression analysis, htseq
 HTSeq is used to count how many reads map to each of the annotated features. HTSeq requires GFF file without fasta code, which is one of the output file of prokka (Remove all the fasta sequences in the GFF file). To produce alignment using BWA,the genome is indexed. The number of reads expressed on an identifiable gene on the assembled genome was counted.

@@ -114,9 +114,7 @@ https://github.com/Ritish-Ayyalusamy/Genome_Analysis/blob/main/trimfastqc/tac.pn
 Genes are mapped to the reference genome using BWA-Burrows Wheeler Alignment.BWA is a software package for mapping low-divergent sequences against a large reference genome, such as the human genome. It consists of three algorithms: BWA-backtrack, BWA-SW and BWA-MEM. The first algorithm is designed for Illumina sequence reads up to 100bp, while the rest two for longer sequences ranged from 70bp to 1Mbp. BWA-MEM and BWA-SW share similar features such as long-read support and split alignment, but BWA-MEM, which is the latest, is generally recommended for high-quality queries as it is faster and more accurate. The output of BWA is an alignment in .sam files, which will be converted to .bam files and sorted using samtools.
 
 bwa index $REF -p lferrdb
-
-# Run BWA MEM
-
+Run BWA MEM
 for A in ERR2036629 ERR2036630 ERR2036631 ERR2036632 ERR2036633 \
 ERR2117288 ERR2117289 ERR2117290 ERR2117291 ERR2117292
 do
@@ -124,6 +122,7 @@ bwa mem -t 4 lferrdb \
 $TRIMREADS${A}_P1.trim.fastq.gz $TRIMREADS${A}_P2.trim.fastq.gz |
 samtools view -b | samtools sort -o ${A}.sorted.bam
 done
+
 $REF the assembled genome
 -p index file
 mem algorithm for index file
@@ -131,8 +130,6 @@ mem algorithm for index file
 view -b output in .bam file
 sort -o sorted in genome order
 
-<html><body>
-<!--StartFragment-->
 
 Experiment ID | File ID | Culture type
 -- | -- | --
